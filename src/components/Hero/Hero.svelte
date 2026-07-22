@@ -16,9 +16,21 @@
     <div class="hero-text">
       <h1>Hi, I am {name}</h1>
       <p>{role}</p>
+
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="/cv.pdf" download class="btn btn-outline">Download CV</a>
+
+        <div class="cv-dropdown">
+          <button class="btn btn-outline cv-btn">Download CV <span class="arrow">▾</span> </button>
+          <div class="dropdown-menu">
+            <a href="/cv-sukanya-en.pdf" download="Sukanya_CV_EN.pdf" class="dropdown-item">
+            English Version
+            </a>
+            <a href="/cv-sukanya-lao.pdf" download="Sukanya_CV_LA.pdf" class="dropdown-item">
+            Lao Version
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -145,6 +157,70 @@
   .badge-2 { top: 42%; right: -15px; animation-delay: 0.8s; }
   .badge-3 { bottom: 15%; left: -20px; animation-delay: 1.6s; }
   .badge-4 { bottom: -5px; right: 40px; animation-delay:2.4s; }
+
+  /* Container ສຳລັບ Dropdown */
+.cv-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.cv-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.arrow {
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+/* ເມື່ອ Hover ໃສ່ປຸ່ມ ໃຫ້ລູກສອນໝຸນ */
+.cv-dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+
+/* ໂຕ Menu Dropdown (ເຊື່ອງໄວ້ກ່ອນ) */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background-color: #1a1a1a; /* ປັບສີພື້ນຫຼັງໃຫ້ເຂົ້າກັບ Theme ເຂັ້ມ */
+  border: 1px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  min-width: 180px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 50;
+  overflow: hidden;
+}
+
+/* ເມື່ອ Hover ເອົາ Mouse ມາຊີ້ ໃຫ້ສະແດງ Menu ອອກມາ */
+.cv-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ແຕ່ລະ ລາຍການໃນ Dropdown */
+.dropdown-item {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #ff2b4a; /* สีกด/Hover (เปลี่ยนตาม Accent Color ของคุณได้) */
+  color: #ffffff;
+}
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }

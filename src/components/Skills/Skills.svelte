@@ -55,45 +55,45 @@
   }
 
   .tabs {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  margin-bottom: 2.5rem;
-  border-bottom: 1px solid #251316;
-  padding-bottom: 0;
-}
-.tab-btn {
-  background: transparent;
-  border: none;
-  color: #888;
-  font-family: monospace;
-  font-size: 0.95rem;
-  padding: 0.75rem 1.25rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-bottom: 2px solid transparent;
-  transition: color 0.2s, border-color 0.2s;
-}
-.tab-btn:hover {
-  color: #eee;
-}
-.tab-btn.active {
-  color: #e63950;
-  border-bottom: 2px solid #e63950;
-}
-.tab-count {
-  background: #1e1e1e;
-  color: #888;
-  font-size: 0.7rem;
-  padding: 0.1rem 0.45rem;
-  border-radius: 10px;
-}
-.tab-btn.active .tab-count {
-  background: #e63950;
-  color: #fff;
-}
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid #251316;
+    padding-bottom: 0;
+  }
+  .tab-btn {
+    background: transparent;
+    border: none;
+    color: #888;
+    font-family: monospace;
+    font-size: 0.95rem;
+    padding: 0.75rem 1.25rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .tab-btn:hover {
+    color: #eee;
+  }
+  .tab-btn.active {
+    color: #e63950;
+    border-bottom: 2px solid #e63950;
+  }
+  .tab-count {
+    background: #1e1e1e;
+    color: #888;
+    font-size: 0.7rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 10px;
+  }
+  .tab-btn.active .tab-count {
+    background: #e63950;
+    color: #fff;
+  }
   
   .skill-grid {
     display: grid;
