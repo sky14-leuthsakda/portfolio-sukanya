@@ -1,7 +1,7 @@
 <script>
   import { myProjects } from '../../data/projects.js';
   import ProjectCard from './ProjectCard.svelte';
-  import { reveal } from '../../lib/reveal.js';
+  import { scrollReveal } from '../../lib/scrollReveal.js';
 </script>
 
 <section id="projects">
@@ -10,7 +10,7 @@
     <h2>My Projects</h2>
     <div class="projects-grid">
       {#each myProjects as project, i}
-        <div use:reveal={i * 100}>
+        <div use:scrollReveal={{ delay: i * 180 }}>
           <ProjectCard {project} index={i} />
         </div>
       {/each}

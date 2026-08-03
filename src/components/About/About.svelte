@@ -1,10 +1,12 @@
 <script>
+    import { scrollReveal } from "../../lib/scrollReveal.js";
+
     export let profileImage = "/images/profile.jpg";
 </script>
 
 <section id="about">
   <div class="cotainer about-grid">
-    <div class="photo-card card">
+    <div class="photo-card card" use:scrollReveal>
       <div class="terminal-dots">
         <span class="dot red"></span>
         <span class="dot yellow"></span>
@@ -16,7 +18,7 @@
       </div>
     </div>
 
-    <div class="bio-content">
+    <div class="bio-content" use:scrollReveal={{ delay: 150 }}>
       <span class="eyebrow">about me</span>
       <h2>About Me</h2>
 

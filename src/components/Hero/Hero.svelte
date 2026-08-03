@@ -1,4 +1,6 @@
 <script>
+  import { contactLinks } from "../../data/contact.js";
+
   export let name = "Sukanya Leuthsakda";
   export let role = "Aspiring Full Stack Developer";
 
@@ -14,7 +16,7 @@
   <div class="hero-grid">
 
     <div class="hero-text">
-      <h1>Hi, I am {name}</h1>
+      <h1>Hi, I am <span class="name-highlight">{name}</span></h1>
       <p>{role}</p>
 
       <div class="hero-actions">
@@ -31,6 +33,14 @@
             </a>
           </div>
         </div>
+      </div>
+
+      <div class="social-links">
+        {#each contactLinks as link }
+          <a href={link.url} target="_blank" rel="noopener noreferrer" class="social-icon">
+            <img src={link.iconUrl} alt={link.name} />
+          </a>          
+        {/each}
       </div>
     </div>
 
@@ -68,6 +78,9 @@
     margin-bottom: 0.75rem;
     color: var(--text-primary);
   }
+  .name-highlight {
+    color: var(--accent-bright);
+  }
   p {
     font-family: var(--font-mono);
     font-size: 1.1rem;
@@ -90,6 +103,11 @@
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
   }
   .hero-visual {
     display: flex;
@@ -220,6 +238,31 @@
 .dropdown-item:hover {
   background-color: #ff2b4a; /* สีกด/Hover (เปลี่ยนตาม Accent Color ของคุณได้) */
   color: #ffffff;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #111;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.social-icon:hover {
+  border-color: #e63950;
+  transform: translateY(-3px);
+}
+.social-icon img {
+  width: 18px;
+  height: 18px;
 }
 
 @keyframes float {

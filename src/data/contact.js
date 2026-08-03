@@ -23,5 +23,10 @@ export const contactLinks = [
     name: "TikTok",
     iconUrl: "https://cdn.simpleicons.org/tiktok/ffffff",
     url: "https://tiktok.com/@username"
-  }
+  },
+  {
+  name: "Instagram",
+  iconUrl: "https://cdn.simpleicons.org/instagram",
+  url: "https://instagram.com/username"
+  },
 ];
