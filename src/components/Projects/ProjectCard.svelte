@@ -57,9 +57,9 @@
   }
 
   .dossier-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--accent-bright);
-    box-shadow: 0 12px 40px rgba(166, 25, 38, 0.35);
+  transform: translateY(-6px);
+  border-color: var(--accent-bright);
+  box-shadow: var(--shadow-elevated), var(--shadow-glow);
   }
 
   .ghost-number {

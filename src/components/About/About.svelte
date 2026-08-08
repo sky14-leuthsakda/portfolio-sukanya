@@ -5,7 +5,7 @@
 </script>
 
 <section id="about">
-  <div class="cotainer about-grid">
+  <div class="container about-grid">
     <div class="photo-card card" use:scrollReveal>
       <div class="terminal-dots">
         <span class="dot red"></span>
@@ -182,6 +182,7 @@
   @media (max-width: 768px) {
   .about-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
     }
   }
 </style>

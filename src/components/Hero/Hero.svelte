@@ -269,4 +269,49 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-10px);}
 }
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .hero-actions .btn {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .code-body {
+    white-space: pre;
+    overflow: auto;
+    font-size: 0.75rem;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .hero-visual {
+  padding: 3rem 0 1rem;
+  max-width: 380px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  }
+
+  .badge-1 { top: -14px; left: 8px; }
+  .badge-2 { top: auto; bottom: -14px; right: 4px; }
+  .badge-3 { display: none; }
+  .badge-4 { display: none; }
+}
 </style>

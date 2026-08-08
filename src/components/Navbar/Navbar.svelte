@@ -18,11 +18,17 @@
 </nav>
 
 <style>
+
   nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
   }
   ul {
     display: flex;
@@ -57,36 +63,16 @@
 
   ul a:hover::after {
   width: 100%;
-}
-
-  @media (max-width: 768px) {
-    nav {
-      flex-direction: column;
-      gap: 1rem;
-      padding: 1rem;
-    }
-
-    ul {
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.8rem;
-    }
   }
-
-  nav {
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
-}
-
-.logo {
+  .logo {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   color: var(--accent-bright);
-}
+  }
 
-.theme-btn {
+  .theme-btn {
   background: var(--surface);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
@@ -95,10 +81,42 @@
   cursor: pointer;
   font-family: var(--font-body);
   transition: all 0.25s ease;
-}
+  }
 
-.theme-btn:hover {
+  .theme-btn:hover {
   border-color: var(--accent-bright);
   background: var(--accent-glow);
-}
+  }
+
+   @media (max-width: 768px) {
+    nav {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-areas:
+        "logo theme"
+        "links links";
+      align-items: center;
+      row-gap: 1rem;
+      padding: 1rem;
+    }
+
+    .logo {
+      grid-area: logo;
+      text-align: left;
+    }
+
+    .theme-btn {
+      grid-area: theme;
+      justify-self: end;
+    }
+
+    ul {
+      grid-area: links;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.8rem;
+      margin: 0;
+      padding: 0;
+    }
+  }
 </style>
